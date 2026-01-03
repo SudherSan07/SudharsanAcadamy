@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LED Blink Project - Sudhar Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-detail img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin: 10px 0;
+        }
+
+        .code-block {
+            background: #222;
+            color: #0f0;
+            padding: 20px;
+            border-radius: 10px;
+            overflow-x: auto;
+            font-family: monospace;
+        }
+    </style>
+</head>
+
+<body data-theme="light">
+    <nav class="navbar">
+        <div class="logo">
+            <h3>SUDHAR ACADEMY</h3>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="embedded_basic_projects.html">Back to Projects</a>
+        </div>
+        <div class="theme-switch">
+            <button class="theme-btn" data-theme-value="light">Light</button>
+            <button class="theme-btn" data-theme-value="dark">Dark</button>
+            <button class="theme-btn" data-theme-value="gaming">Gaming</button>
+            <button class="theme-btn" data-theme-value="glassy">Glassy</button>
+        </div>
+    </nav>
+
+    <div class="container mt-4 project-detail">
+        <h1 class="section-title">Project 1: LED Blink</h1>
+
+        <div class="glass-panel mb-4">
+            <h2><i class="fas fa-info-circle"></i> Introduction</h2>
+            <p>This project demonstrates how to control a Light Emitting Diode (LED) using a microcontroller. We will
+                turn the LED on for 1 second and off for 1 second repeatedly.</p>
+        </div>
+
+        <div class="grid">
+            <div class="card">
+                <h3><i class="fas fa-microchip"></i> Components Required</h3>
+                <ul>
+                    <li>Arduino Uno (or any microcontroller)</li>
+                    <li>LED (Red/Green)</li>
+                    <li>220 Ohm Resistor</li>
+                    <li>Breadboard & Jumper Wires</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3><i class="fas fa-project-diagram"></i> Connections</h3>
+                <p><strong>LED Anode (+)</strong> -> Pin 13 (Arduino)<br>
+                    <strong>LED Cathode (-)</strong> -> Resistor -> GND
+                </p>
+            </div>
+        </div>
+
+        <div class="glass-panel mt-4">
+            <h3><i class="fas fa-image"></i> Circuit Diagram & Visuals</h3>
+            <div class="grid">
+                <img src="https://images.unsplash.com/photo-1555664424-778a69022365?w=500&auto=format&fit=crop"
+                    alt="Circuit Setup">
+                <img src="https://placehold.co/600x400?text=Circuit+Diagram" alt="Schematic">
+            </div>
+        </div>
+
+        <div class="glass-panel mt-4">
+            <h3><i class="fas fa-code"></i> Source Code</h3>
+            <div class="code-block">
+                <pre>
+void setup() {
+  pinMode(13, OUTPUT); // Initialize Pin 13 as Output
+}
+
+void loop() {
+  digitalWrite(13, HIGH); // Turn LED ON
+  delay(1000);            // Wait for 1 second
+  digitalWrite(13, LOW);  // Turn LED OFF
+  delay(1000);            // Wait for 1 second
+}
+</pre>
+            </div>
+        </div>
+
+        <div class="glass-panel mt-4">
+            <h3><i class="fas fa-video"></i> Video Tutorial</h3>
+            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+                <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                    src="https://www.youtube.com/embed/5rO77e8a9f0" title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to PCB Design - Sudhar Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="page-pcb" data-theme="light">
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <i class="fas fa-project-diagram fa-2x"></i>
+                <div style="margin-left: 10px;">
+                    <h1 style="font-family: 'Orbitron', sans-serif; font-size: 1.5rem; margin:0; line-height:1;">SUDHAR
+                    </h1>
+                    <span style="font-size: 0.7rem; letter-spacing: 2px; display:block;">PCB ACADEMY</span>
+                </div>
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="pcb.html">Back</a>
+        </div>
+        <div class="theme-switch">
+            <button class="theme-btn" data-theme-value="light">Light</button>
+            <button class="theme-btn" data-theme-value="dark">Dark</button>
+            <button class="theme-btn" data-theme-value="gaming">Gaming</button>
+            <button class="theme-btn" data-theme-value="glassy">Glassy</button>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="section-title">Introduction to PCB Design</h1>
+
+        <div class="glass-panel mb-4">
+            <h2><i class="fas fa-layer-group"></i> What is a PCB?</h2>
+            <p>A <strong>Printed Circuit Board (PCB)</strong> is the backbone of any electronic device. It is a board
+                that mechanically supports and electrically connects electronic components using conductive tracks,
+                pads, and other features etched from copper sheets laminated onto a non-conductive substrate.</p>
+            <p>Instead of messy wires (like on a breadboard), a PCB provides a professional, stable, and compact way to
+                build electronics!</p>
+        </div>
+
+        <div class="grid mb-4">
+            <div class="card">
+                <h3><i class="fas fa-pencil-alt"></i> 1. Schematic Design</h3>
+                <p>The blueprint. You draw the logical connections between components (Resistors, ICs, Connectors) in
+                    your EDA software.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-draw-polygon"></i> 2. PCB Layout</h3>
+                <p>The physical design. You place components on the board and "route" the copper tracks to connect them
+                    according to the schematic.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-industry"></i> 3. Manufacturing</h3>
+                <p>Generating "Gerber" files and sending them to a factory (like JLCPCB or PCBWay) to produce the
+                    physical board.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-vial"></i> 4. Assembly (PCBA)</h3>
+                <p>Soldering the physical components onto the manufactured PCB to make it functional.</p>
+            </div>
+        </div>
+
+        <div class="glass-panel">
+            <h2><i class="fas fa-tools"></i> Popular Software</h2>
+            <div class="grid">
+                <div class="card" style="padding: 1rem;">
+                    <strong>EasyEDA:</strong> Perfect for complete beginners. Web-based and very intuitive.
+                </div>
+                <div class="card" style="padding: 1rem;">
+                    <strong>KiCad:</strong> The industry-standard open-source tool. Powerful and free.
+                </div>
+                <div class="card" style="padding: 1rem;">
+                    <strong>Altium Designer:</strong> Professional-grade software used by big tech companies.
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to IoT - Sudhar Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="page-iot" data-theme="light">
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <i class="fas fa-wifi fa-2x"></i>
+                <div style="margin-left: 10px;">
+                    <h1 style="font-family: 'Orbitron', sans-serif; font-size: 1.5rem; margin:0; line-height:1;">SUDHAR
+                    </h1>
+                    <span style="font-size: 0.7rem; letter-spacing: 2px; display:block;">IOT ACADEMY</span>
+                </div>
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="iot.html">Back</a>
+        </div>
+        <div class="theme-switch">
+            <button class="theme-btn" data-theme-value="light" onclick="setTheme('light')">Light</button>
+            <button class="theme-btn" data-theme-value="dark" onclick="setTheme('dark')">Dark</button>
+            <button class="theme-btn" data-theme-value="gaming" onclick="setTheme('gaming')">Gaming</button>
+            <button class="theme-btn" data-theme-value="glassy" onclick="setTheme('glassy')">Glassy</button>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="section-title">Introduction to IoT</h1>
+
+        <div class="glass-panel mb-4">
+            <h2><i class="fas fa-cloud-upload-alt"></i> What is IoT?</h2>
+            <p>The **Internet of Things (IoT)** refers to the network of physical objects—"things"—that are embedded
+                with sensors, software, and other technologies for the purpose of connecting and exchanging data with
+                other devices and systems over the internet.</p>
+            <p>In simple terms: It's about taking dumb devices (like a light bulb) and making them smart by connecting
+                them to the internet so you can control them from your phone!</p>
+        </div>
+
+        <div class="grid mb-4">
+            <div class="card">
+                <h3><i class="fas fa-microchip"></i> 1. The Device (Thing)</h3>
+                <p>This is the hardware. Examples include ESP8266 (NodeMCU), ESP32, or Raspberry Pi. They have Wi-Fi
+                    capabilities built-in.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-wifi"></i> 2. Connectivity</h3>
+                <p>The medium to talk to the cloud. Usually Wi-Fi, Ethernet, Cellular (4G/5G), or LoRaWAN.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-server"></i> 3. The Cloud</h3>
+                <p>Where data is stored and processed. Examples: AWS IoT, Google Cloud, Blynk, Thingspeak.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-mobile-alt"></i> 4. User Interface</h3>
+                <p>How you interact with the device. A mobile app or a web dashboard to see data or flip switches.</p>
+            </div>
+        </div>
+
+        <div class="glass-panel">
+            <h2><i class="fas fa-road"></i> Learning Path</h2>
+            <ol style="margin-left: 20px; line-height: 1.8;">
+                <li>Start with <strong>ESP8266</strong> or <strong>ESP32</strong>.</li>
+                <li>Learn basic <strong>HTTP</strong> requests (GET/POST).</li>
+                <li> Understand <strong>MQTT</strong> protocol (lightweight messaging).</li>
+                <li>Build a dashboard using <strong>Blynk</strong> or a custom Web Server.</li>
+            </ol>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

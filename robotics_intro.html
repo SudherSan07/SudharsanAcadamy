@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Robotics - Sudhar Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="page-robotics" data-theme="light">
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <i class="fas fa-robot fa-2x"></i>
+                <div style="margin-left: 10px;">
+                    <h1 style="font-family: 'Orbitron', sans-serif; font-size: 1.5rem; margin:0; line-height:1;">SUDHAR
+                    </h1>
+                    <span style="font-size: 0.7rem; letter-spacing: 2px; display:block;">ROBOTICS ACADEMY</span>
+                </div>
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="robotics.html">Back</a>
+        </div>
+        <div class="theme-switch">
+            <button class="theme-btn" data-theme-value="light">Light</button>
+            <button class="theme-btn" data-theme-value="dark">Dark</button>
+            <button class="theme-btn" data-theme-value="gaming">Gaming</button>
+            <button class="theme-btn" data-theme-value="glassy">Glassy</button>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="section-title">Introduction to Robotics</h1>
+
+        <div class="glass-panel mb-4">
+            <h2><i class="fas fa-microchip"></i> What is Robotics?</h2>
+            <p>Robotics is an interdisciplinary branch of computer science and engineering. Robotics involves design,
+                construction, operation, and use of robots.</p>
+            <p>For beginners, it's the exciting world of making machines move and react to their environment using code!
+            </p>
+        </div>
+
+        <div class="grid mb-4">
+            <div class="card">
+                <h3><i class="fas fa-brain"></i> 1. The Controller (Brain)</h3>
+                <p>The "brain" of the robot, like an Arduino or Raspberry Pi, which processes sensor data and sends
+                    commands to motors.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-cogs"></i> 2. Actuators (Muscles)</h3>
+                <p>These are the parts that create movement, such as DC motors, Servo motors, and Stepper motors.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-eye"></i> 3. Sensors (Senses)</h3>
+                <p>How the robot feels its surroundings. Examples: Ultrasonic (distance), IR (line following), Lidar, or
+                    Cameras.</p>
+            </div>
+            <div class="card">
+                <h3><i class="fas fa-battery-full"></i> 4. Power Source</h3>
+                <p>Robots need juice! Usually Li-ion, Li-Po batteries or lead-acid batteries for larger machines.</p>
+            </div>
+        </div>
+
+        <div class="glass-panel">
+            <h2><i class="fas fa-graduation-cap"></i> Getting Started</h2>
+            <ul style="margin-left: 20px; line-height: 1.8;">
+                <li>Learn the basics of <strong>C++ (Arduino IDE)</strong>.</li>
+                <li>Build a simple <strong>Blinky LED</strong> project (The Hello World of Hardware).</li>
+                <li>Understand how to use a <strong>Motor Driver (L298N)</strong> to control wheel direction.</li>
+                <li>Combine motors and sensors to build your first <strong>Obstacle Avoider Robot</strong>.</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

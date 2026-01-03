@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body data-theme="light">
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <i class="fas fa-microchip fa-2x"></i>
+                <div>
+                    <h1 style="font-family: 'Orbitron', sans-serif; font-size: 1.5rem; margin:0; line-height:1;">SUDHAR
+                    </h1>
+                    <span style="font-size: 0.7rem; letter-spacing: 2px; display:block;">EMBEDDED ACADEMY</span>
+                </div>
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="btn">Login</a>
+        </div>
+        <div class="theme-switch">
+            <button class="theme-btn" data-theme-value="light">Light</button>
+            <button class="theme-btn" data-theme-value="dark">Dark</button>
+            <button class="theme-btn" data-theme-value="gaming">Gaming</button>
+            <button class="theme-btn" data-theme-value="glassy">Glassy</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="glass-panel animate-float" style="max-width: 800px;">
+            <h1 style="font-size: 3.5rem; margin-bottom: 20px;">Master the Future of Tech</h1>
+            <p style="font-size: 1.2rem; margin-bottom: 30px;">Embedded Systems | IoT | Robotics | PCB Design | 3D
+                Modeling</p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="enroll.html" class="btn" style="font-size: 1.2rem; padding: 15px 30px;">Enroll Now</a>
+                <a href="#courses" class="btn" style="background: transparent; border: 2px solid white;">Explore
+                    Courses</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" id="courses">
+        <h2 class="section-title">Our Courses</h2>
+        <div class="grid">
+            <!-- Embedded Systems -->
+            <div class="card">
+                <img src="images/embedded.png" alt="Embedded Systems">
+                <h3>Embedded Systems</h3>
+                <p>Master microcontrollers, sensors, and firmware development.</p>
+                <a href="embedded.html" class="btn mt-4">Start Learning</a>
+            </div>
+
+            <!-- IoT -->
+            <div class="card">
+                <img src="images/iot.png" alt="IoT">
+                <h3>Internet of Things</h3>
+                <p>Connect the world with smart devices and cloud integration.</p>
+                <a href="iot.html" class="btn mt-4">Start Learning</a>
+            </div>
+
+            <!-- Robotics -->
+            <div class="card">
+                <img src="images/robotics.png" alt="Robotics">
+                <h3>Robotics</h3>
+                <p>Build and program intelligent robots and autonomous systems.</p>
+                <a href="robotics.html" class="btn mt-4">Start Learning</a>
+            </div>
+
+            <!-- PCB Design -->
+            <div class="card">
+                <img src="images/pcb.png" alt="PCB Design">
+                <h3>PCB Design</h3>
+                <p>Design professional circuit boards from schematic to production.</p>
+                <a href="pcb.html" class="btn mt-4">Start Learning</a>
+            </div>
+
+            <!-- 3D Modeling -->
+            <div class="card">
+                <img src="images/modeling.png" alt="3D Modeling">
+                <h3>3D Modeling</h3>
+                <p>Create stunning 3D models for printing and visualization.</p>
+                <a href="modeling.html" class="btn mt-4">Start Learning</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sudhar Embedded Academy. All rights reserved.</p>
+        <div style="margin-top: 10px;">
+            <a href="https://www.linkedin.com/in/sudhersan-v-457434289"
+                style="color: var(--text-color); margin: 0 10px;"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://www.instagram.com/single___king_07" style="color: var(--text-color); margin: 0 10px;"><i
+                    class="fab fa-instagram"></i> Instagram</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

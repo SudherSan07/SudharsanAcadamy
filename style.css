@@ -1,0 +1,532 @@
+/* Default (Professional Light Mode) */
+:root {
+    --bg-color: #f7f9fc;
+    --text-color: #2d3748;
+    --primary-color: #3182ce;
+    --secondary-color: #2c5282;
+    --card-bg: #ffffff;
+    --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --border-color: #e2e8f0;
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --glass-border: 1px solid rgba(255, 255, 255, 0.5);
+    --nav-bg: rgba(255, 255, 255, 0.95);
+    --hero-gradient: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+}
+
+[data-theme="dark"] {
+    --bg-color: #1a202c;
+    --text-color: #f7fafc;
+    --primary-color: #63b3ed;
+    --secondary-color: #4299e1;
+    --card-bg: #2d3748;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+    --border-color: #4a5568;
+    --glass-bg: rgba(0, 0, 0, 0.6);
+    --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+    --nav-bg: #2d3748;
+    --hero-gradient: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+}
+
+[data-theme="gaming"] {
+    --bg-color: #050505;
+    --text-color: #00ffcc;
+    --primary-color: #ff0055;
+    --secondary-color: #bf0040;
+    --card-bg: #0a0a0a;
+    --shadow: 0 0 20px rgba(255, 0, 85, 0.6), 0 0 40px rgba(0, 255, 204, 0.4);
+    --border-color: #ff0055;
+    --glass-bg: rgba(20, 20, 20, 0.9);
+    --glass-border: 2px solid #ff0055;
+    --nav-bg: #000000;
+    --hero-gradient: linear-gradient(45deg, #ff00cc, #333399);
+    font-family: 'Orbitron', 'Roboto', sans-serif;
+}
+
+/* Gaming Ultra Animations */
+@keyframes rgb-flow {
+    0% {
+        border-color: #ff0000;
+        box-shadow: 0 0 10px #ff0000;
+    }
+
+    20% {
+        border-color: #ffff00;
+        box-shadow: 0 0 10px #ffff00;
+    }
+
+    40% {
+        border-color: #00ff00;
+        box-shadow: 0 0 10px #00ff00;
+    }
+
+    60% {
+        border-color: #00ffff;
+        box-shadow: 0 0 10px #00ffff;
+    }
+
+    80% {
+        border-color: #0000ff;
+        box-shadow: 0 0 10px #0000ff;
+    }
+
+    100% {
+        border-color: #ff00ff;
+        box-shadow: 0 0 10px #ff00ff;
+    }
+}
+
+[data-theme="gaming"] .card,
+[data-theme="gaming"] .btn,
+[data-theme="gaming"] .navbar {
+    animation: rgb-flow 5s linear infinite alternate;
+    border-width: 2px;
+    border-style: solid;
+}
+
+[data-theme="gaming"] h1,
+[data-theme="gaming"] h2 {
+    text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #ff00de, 0 0 30px #ff00de, 0 0 40px #ff00de;
+}
+
+/* Enhanced Glassy Mode */
+[data-theme="glassy"] {
+    --bg-color: transparent;
+    --text-color: #ffffff;
+    --primary-color: #e0f2fe;
+    --secondary-color: #bae6fd;
+    --card-bg: rgba(255, 255, 255, 0.1);
+    --shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    --border-color: rgba(255, 255, 255, 0.2);
+    --glass-bg: rgba(255, 255, 255, 0.15);
+    --glass-border: 1px solid rgba(255, 255, 255, 0.3);
+    --nav-bg: rgba(20, 20, 20, 0.4);
+    --hero-gradient: none;
+}
+
+[data-theme="glassy"] .glass-panel,
+[data-theme="glassy"] .card,
+[data-theme="glassy"] .navbar {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    min-height: 100vh;
+    /* Ensure backgrounds stretch */
+    background-attachment: fixed;
+}
+
+/* Glassy Background specific */
+body[data-theme="glassy"] {
+    background: url('images/glassy_bg.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+body[data-theme="glassy"].page-embedded {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/embedded.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+body[data-theme="glassy"].page-iot {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/iot.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+body[data-theme="glassy"].page-robotics {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/robotics.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+body[data-theme="glassy"].page-pcb {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/pcb.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+body[data-theme="glassy"].page-modeling {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/modeling.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Gaming overrides */
+body[data-theme="gaming"] {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+        repeating-linear-gradient(0deg, transparent, transparent 2px, #003300 3px, transparent 4px);
+    background-size: cover;
+}
+
+body[data-theme="gaming"] .card {
+    border: 1px solid var(--primary-color);
+    box-shadow: 0 0 10px var(--primary-color), inset 0 0 20px rgba(255, 0, 85, 0.2);
+}
+
+body[data-theme="gaming"] .card:hover {
+    transform: scale(1.05) rotate(1deg);
+    box-shadow: 0 0 30px var(--primary-color), 0 0 50px var(--secondary-color);
+    z-index: 10;
+}
+
+body[data-theme="gaming"] h1,
+body[data-theme="gaming"] h2,
+body[data-theme="gaming"] h3 {
+    text-shadow: 0 0 10px var(--primary-color), 0 0 20px var(--primary-color);
+}
+
+/* Animations */
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 5px var(--primary-color);
+    }
+
+    50% {
+        box-shadow: 0 0 20px var(--primary-color), 0 0 10px var(--secondary-color);
+    }
+
+    100% {
+        box-shadow: 0 0 5px var(--primary-color);
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.animate-float {
+    animation: float 4s ease-in-out infinite;
+}
+
+.gaming-glow {
+    animation: glow 2s infinite alternate;
+}
+
+/* Common Components */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.navbar {
+    background: var(--nav-bg);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .logo a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: transform 0.3s ease;
+}
+
+.navbar .logo i {
+    color: var(--primary-color);
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 0 5px var(--primary-color));
+}
+
+.navbar .logo:hover a {
+    transform: scale(1.05);
+}
+
+.navbar .logo:hover i {
+    transform: rotate(360deg);
+}
+
+.nav-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+.btn {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+/* Glassy Specifics */
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: var(--glass-border);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+/* Sections */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: var(--hero-gradient);
+    color: white;
+    /* Hero text usually white on gradient */
+    border-radius: 0 0 50px 50px;
+    margin-bottom: 40px;
+}
+
+body[data-theme="glassy"] .hero,
+body[data-theme="gaming"] .hero {
+    background: transparent;
+    border-radius: 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* Advanced Card Effects */
+.card {
+    background: var(--card-bg);
+    border-radius: 16px;
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.03);
+    box-shadow: var(--shadow);
+    z-index: 10;
+}
+
+body[data-theme="gaming"] .card {
+    border: 1px solid transparent;
+    background-clip: padding-box;
+    box-shadow: 0 0 10px rgba(0, 255, 204, 0.1);
+}
+
+body[data-theme="gaming"] .card:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: -1;
+    margin: -2px;
+    border-radius: inherit;
+    background: linear-gradient(45deg, #ff0055, #00ffcc);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+body[data-theme="gaming"] .card:hover:before {
+    opacity: 1;
+}
+
+/* Glitch Effect for Gaming Titles */
+@keyframes glitch {
+    0% {
+        transform: translate(0);
+    }
+
+    20% {
+        transform: translate(-2px, 2px);
+    }
+
+    40% {
+        transform: translate(-2px, -2px);
+    }
+
+    60% {
+        transform: translate(2px, 2px);
+    }
+
+    80% {
+        transform: translate(2px, -2px);
+    }
+
+    100% {
+        transform: translate(0);
+    }
+}
+
+body[data-theme="gaming"] .section-title:hover {
+    animation: glitch 0.3s cubic-bezier(.25, .46, .45, .94) both infinite;
+    color: #ff00cc;
+    text-shadow: 2px 2px #00ffcc;
+}
+
+/* 3D Tilt Container for Hero */
+.hero {
+    perspective: 1000px;
+}
+
+.hero .glass-panel {
+    transform-style: preserve-3d;
+    transition: transform 0.5s;
+}
+
+.hero .glass-panel:hover {
+    transform: rotateX(5deg) rotateY(5deg);
+}
+
+/* Glassy Ultra */
+body[data-theme="glassy"] .card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+}
+
+body[data-theme="glassy"] .card:hover {
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 8px 32px 0 rgba(255, 255, 255, 0.2);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+/* Theme Toggles */
+.theme-switch {
+    display: flex;
+    gap: 10px;
+}
+
+.theme-btn {
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 1px solid var(--text-color);
+    background: transparent;
+    color: var(--text-color);
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.theme-btn.active {
+    background: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* Forms */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+    background: var(--nav-bg);
+    border-top: 1px solid var(--border-color);
+}
+
+/* Utility */
+.text-center {
+    text-align: center;
+}
+
+.mt-4 {
+    margin-top: 1rem;
+}
+
+.mb-4 {
+    margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        margin: 0 5px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem !important;
+    }
+}

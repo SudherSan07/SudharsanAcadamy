@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrollment - Sudhar Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="light">
+    <nav class="navbar">
+        <div class="logo">
+            <h3>SUDHAR ACADEMY</h3>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+        </div>
+        <div class="theme-switch">
+            <!-- Buttons -->
+            <button class="theme-btn" data-theme-value="light">Light</button>
+            <button class="theme-btn" data-theme-value="dark">Dark</button>
+            <button class="theme-btn" data-theme-value="gaming">Gaming</button>
+            <button class="theme-btn" data-theme-value="glassy">Glassy</button>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="glass-panel" style="max-width: 600px; margin: 0 auto;">
+            <h2 class="text-center mb-4">Enroll Now</h2>
+            <form id="enroll-form">
+                <label>Full Name</label>
+                <input type="text" name="name" required placeholder="John Doe">
+
+                <label>Phone Number</label>
+                <input type="tel" name="phone" required placeholder="+91 93449 66327">
+
+                <label>Interested Course</label>
+                <select name="course"
+                    style="width: 100%; padding: 12px; margin: 8px 0; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-color);">
+                    <option value="Embedded Systems">Embedded Systems</option>
+                    <option value="IoT">Internet of Things</option>
+                    <option value="Robotics">Robotics</option>
+                    <option value="PCB Design">PCB Design</option>
+                    <option value="3D Modeling">3D Modeling</option>
+                </select>
+
+                <button type="submit" class="btn" style="width: 100%; margin-top: 20px;">Send Enrollment
+                    Request</button>
+            </form>
+            <p class="text-center mt-4" style="font-size: 0.9rem; opacity: 0.8;">Clicking submit will open your email
+                client to send details to sudhersan505@gmail.com</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
